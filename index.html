@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travis in the Wild | Wilderness & Alpine Expeditions</title>
+    <!-- Google Fonts for a premium aesthetic -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Premium Sticky Navigation Bar -->
+    <header>
+        <div class="logo">Travis in the Wild 🌲</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#register">Join Club</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Split Component -->
+        <section id="home" class="hero-split">
+            <div class="hero-text">
+                <span class="welcome-tag">The Wilderness Expedition</span>
+                <h1>Welcome to <br><span class="highlight-text">Travis in the Wild.</span></h1>
+                <p>From the sweeping cliffs of the Gorges Valley to the freezing heights of Shipton's Camp, I map out raw adventures. Let me guide you past the emerald tarns straight to the jagged peaks of Mount Kenya.</p>
+                <div class="hero-buttons">
+                    <a href="#destinations" class="btn-primary">View Destinations</a>
+                    <a href="#register" class="btn-secondary">Join The Club</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-caption">📍 High altitude camping, Mt. Kenya</div>
+            </div>
+        </section>
+
+        <!-- Expedition Deep Dive Section -->
+        <section id="destinations" class="mount-kenya-section">
+            <div class="destination-container">
+                <h2>Conquering Mount Kenya 🏔️</h2>
+                <p class="subtitle">Africa's second-highest peak is calling your name. From the jagged peaks of Batian and Nelion to the hiker-friendly Point Lenana, Mount Kenya offers an unforgettable trekking experience through unique moorlands and glacial lakes.</p>
+                <div class="tips-grid">
+                    <div class="tip-box">
+                        <div class="badge">Route 01</div>
+                        <h4>Sirimon Route</h4>
+                        <p>The most popular and scenic route. Offers a steady climb and beautiful camp sites like Judmaier and Shipton's.</p>
+                    </div>
+                    <div class="tip-box">
+                        <div class="badge">Route 02</div>
+                        <h4>Chogoria Route</h4>
+                        <p>The most beautiful route, featuring dramatic views of the Gorges Valley and the stunning Lake Michaelson.</p>
+                    </div>
+                    <div class="tip-box">
+                        <div class="badge">Planning</div>
+                        <h4>Best Time to Climb</h4>
+                        <p>January to February and July to October offer the clearest days and the safest hiking conditions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lead Generation Section -->
+        <section id="register" class="interact-section">
+            <div class="section-content-wrapper">
+                <h2>Join the Travis Travel Club 🌍</h2>
+                <p>Get exclusive weekend itinerary plans, budget breakdowns, and upcoming group trip notifications straight to your inbox.</p>
+                <form id="register-form" action="https://formspree.io" method="POST" class="inline-form">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email Address" required>
+                    <button type="submit">Join Community</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Production-Ready Contact Engine -->
+        <section id="contact" class="contact-section">
+            <h2>Get In Touch</h2>
+            <p>Have a question about planning your next trip or want to collaborate? Drop a message below!</p>
+            <form id="contact-form" action="https://formspree.io" method="POST">
+                <div class="form-group">
+                    <label for="contact-name">Full Name</label>
+                    <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-email">Email Address</label>
+                    <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-message">Your Message</label>
+                    <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your upcoming expedition plans..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Professional Site Footer -->
+    <footer>
+        <p>&copy; 2026 Travis in the Wild. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
